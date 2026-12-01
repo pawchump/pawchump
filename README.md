@@ -2,7 +2,7 @@
 <div align=center>
 
   
-<img width="400" height="400" alt="Untitled39_20261201155944" src="https://github.com/user-attachments/assets/3bef6340-e951-4cde-826a-67d3206da902" />
+<img width="400" height="400" alt="sharps pfp" src="https://github.com/user-attachments/assets/2df13a2a-6ca9-4456-bc8b-c2bc67428fc2" />
 
 
 
