@@ -18,4 +18,4 @@ ${\textsf{\color{blue}' Finn selfshipper " }}$
 <details>
 <summary>$\text{\small\it\color{blue}dni}$ </summary><br>
   
-$\text{\small\it\color{blue}Blehh}}$
+$\text{\small\it\color{blue}Blehh}$
