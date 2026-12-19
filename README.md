@@ -2,13 +2,15 @@
   
 <img width="1600" height="240" alt="Untitled1_20261216070820" src="https://github.com/user-attachments/assets/af663241-6bd1-4213-8f75-18e838112449" />
 
+<div align=center>
+
 ${\textsf{\color{blue}" Them . They . Pup '}}$
 
 ${\textsf{\color{blue}' Finn selfshipper " }}$
 
 ${\textsf{\color{blue}" Sharkkin selfshipper ' }}$
 
-${\textsf{\color{blue}" Friends with a proshipper and a darkshipper'}}$
+${\textsf{\color{blue}" Friends with a proship and a darkship'}}$
 
 $\textsf{\color{blue}' Not a proshipper neither a Darkshipper— I don't ship kidxadult. "}$
 
