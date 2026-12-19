@@ -6,6 +6,12 @@ ${\textsf{\color{blue}" Them . They . Pup '}}$
 
 ${\textsf{\color{blue}' Finn selfshipper " }}$
 
+$\text{\small\it\color{blue} " Sharkkin selfshipper ' }$
+
+$\text{\small\it\color{blue}" Friends with a proshipper and a darkshipper—because why not? '}$
+
+$\text{\small\it\color{blue}' Not a proshipper neither a Darkshipper— I don't ship kidxadult. "}$
+
 <div align=center>
 
 </details>
