@@ -13,6 +13,6 @@ ${\textsf{\color{blue}' Finn selfshipper " }}$
 <summary>$\text{\small\it\color{blue}dni}$ </summary><br>
   
 $\text{\small\it\color{white}Blehh}$
-$\text{\small\it\color{white}Tell my 16 year old friend if they want to be their kitty.}$
+$\text{\small\it\color{white}Told my 16 year old friend if they want to be their kitty.}$
 
 
