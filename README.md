@@ -6,7 +6,7 @@ ${\textsf{\color{blue}" Them . They . Pup '}}$
 
 ${\textsf{\color{blue}' Finn selfshipper " }}$
 
-$\textsf{\color{blue} " Sharkkin selfshipper ' }}$
+$\textsf{\color{blue}" Sharkkin selfshipper '}}$
 
 ${\textsf{\color{blue}" Friends with a proshipper and a darkshipper—because why not? '}}$
 
