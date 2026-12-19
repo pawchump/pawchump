@@ -10,7 +10,7 @@ ${\textsf{\color{blue}" Sharkkin selfshipper ' }}$
 
 ${\textsf{\color{blue}" Friends with a proshipper and a darkshipper—because why not? '}}$
 
-$\textsf{\color{blue}' Not a proshipper neither a Darkshipper— I don't ship kidxadult. "}$
+$\textsf{\color{blue}' Not a proshipper neither a Darkshipper— I don't ship kidxadult. "
 
 <div align=center>
 
