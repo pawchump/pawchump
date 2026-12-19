@@ -11,3 +11,11 @@
 ${\textsf{\color{blue}" Them . They . Pup '}}$
 
 ${\textsf{\color{blue}' Finn selfshipper " }}$
+
+<div align=center>
+
+</details>
+<details>
+<summary>$\text{\small\it\color{blue}dni}$ </summary><br>
+  
+$\text{\small\it\color{blue}Blehh}}$
