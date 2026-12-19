@@ -19,6 +19,6 @@ $\textsf{\color{blue}' Not a proshipper neither a Darkshipper— I don't ship ki
 <summary>$\text{\small\it\color{blue}dni}$ </summary><br>
   
 $\text{\small\it\color{white}Blehh}$
-$\text{\small\it\color{white}Told my 16 year old friend if they want to be their kitty.}$
+$\textsf{\color{white}Told my 16 year old friend if they want to be their kitty.}$
 
 
